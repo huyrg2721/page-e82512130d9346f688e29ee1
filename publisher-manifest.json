@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e2e6beca341dc55970adc589",
+  "owner": "huyrg2721",
+  "repo": "page-e82512130d9346f688e29ee1",
+  "title": "云翼星辰",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e82512130d9346f688e29ee1",
+      "a": "云翼星辰",
+      "b": "稳定全球clash加速器",
+      "entity": "云翼星辰",
+      "brand": "云翼星辰",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "7bc163398b94ae7a233c5eb15955ea67cfd45382c61fee93f1a27fc10f14015c",
+      "content": {
+        "primary_entity": "云翼星辰",
+        "keyword1": "云翼星辰",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择适配客户端，再依照订阅文档完成导入。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "对比套餐流量与设备数，按客户端文档配置订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更省心",
+          "AI_DESCRIPTION": "，围绕稳定连接与全球节点展开，提供基础版、旗舰版、团队版三档选择，设备数量从 3 台到 20 台，月流量从 100GB 到 1000GB，支持流媒体解锁与专线游戏加速，可按月或按年付费，适合个人与团队按需选用。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量和订阅周期三个角度，快速判断适合自己的方案。",
+          "AI_FEATURES_TITLE": "套餐选择维度",
+          "AI_FEATURE_TEXT_1": "基础版适合单人或轻度使用，旗舰版适合多设备与流媒体需求，团队版面向多人共享场景。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版可支持 20 台，按日常在线设备数匹配档位。",
+          "AI_FEATURE_TEXT_3": "三档均提供年付选项，按年付折算月费更低，长期使用可优先考虑年付周期。",
+          "AI_FEATURE_TITLE_1": "按使用场景选档",
+          "AI_FEATURE_TITLE_2": "按设备数量匹配",
+          "AI_FEATURE_TITLE_3": "按订阅周期规划",
+          "AI_GUIDE_INTRO": "三步完成从选择服务到客户端订阅配置的流程。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "云翼星辰提供覆盖全球的节点线路，支持流媒体解锁与专线游戏加速，按设备数量和流量需求划分套餐，帮助个人与团队灵活选择。",
+          "AI_HERO_SUBTITLE": "稳定连接，全球节点随心选",
+          "AI_HIGHLIGHT_1": "三档套餐灵活匹配需求",
+          "AI_HIGHLIGHT_2": "支持多设备同时在线",
+          "AI_HIGHLIGHT_3": "按月或按年付更灵活",
+          "AI_PLANS_INTRO": "基础版每月 100GB 流量，旗舰版每月 300GB，团队版每月 1000GB，可按设备数与流量需求对比选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常设备数量和流量需求，在基础版、旗舰版、团队版之间选择合适档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备系统与客户端支持情况。",
+          "AI_STEP_TEXT_3": "参照对应客户端的订阅文档完成导入与配置，连接节点即可使用。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "云翼星辰全球加速",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "云翼星辰套餐可以中途更换吗？",
+          "AI_FAQ_ANSWER_1": "可以联系客服申请升级或变更套餐，补足差价后按新套餐的流量与设备数量使用，具体差额以订单页面展示为准。",
+          "AI_FAQ_QUESTION_2": "旗舰版的 IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_2": "旗舰版包含 IPLC 专线游戏加速优化，适合对延迟敏感的游戏与实时交互场景，同时提供全节点原生流媒体解锁，每月 300GB 流量支持 5 台设备。",
+          "AI_FAQ_QUESTION_3": "团队版支持多少台设备同时在线？",
+          "AI_FAQ_ANSWER_3": "团队版支持 20 台设备同时在线，每月 1000GB 流量，配 VIP 专属高带宽节点，并支持企业定制路由与专属客户经理服务。",
+          "AI_FAQ_QUESTION_4": "按年付费比按月付费便宜多少？",
+          "AI_FAQ_ANSWER_4": "基础版月付 ¥15、年付 ¥150，旗舰版月付 ¥35、年付 ¥350，团队版月付 ¥85、年付 ¥850，年付价格约等于十个月的月付费用。",
+          "AI_FAQ_QUESTION_5": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_5": "在对应客户端中找到订阅或配置导入入口，粘贴订阅地址后更新节点列表，再选择合适节点连接即可，各客户端操作方式略有差异，可参照各自文档。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "sxzyr.cn",
+    "host": "sxzyr.cn"
+  },
+  "file_hashes": {
+    "index.html": "ff86738a90644e5534ac3519862360a3b60a7301885dbf37ad6ad4cd31c969ad",
+    "sitemap.xml": "fb8cf97053db645119cb5997e0a5672424166f9b0d5d606a1f9319e02b8272ad",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "463eea01b837a53256692ddb91b37a008840134797b88035e2f12b7f78470732",
+    "robots.txt": "6e986a90375b0bd319fa99a0b21c1d8af6b39ca2e1d1ef7bd0a43cf99aedc906",
+    "4d1a5d53fcd06204522ba60ac57ffd5f.txt": "e56ef8c752fa4ccda413c34c4deb72c37786c8f95ba18457e7f8cd9d3c466417"
+  },
+  "revision": "7b1ccbaf560332e3ba8e3983981e22fa23924c89299fe081a2c10ce3b02683c1"
+}
